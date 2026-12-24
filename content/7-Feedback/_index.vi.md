@@ -1,42 +1,43 @@
 ---
-title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+title: "Sharing and Feedback"
+date: 2026-12-24
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
+### Đánh giá tổng quan
 
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
+**1. Môi trường làm việc**
 
-### Đánh giá chung
+Được làm việc trực tiếp tại văn phòng AWS là một trong những trải nghiệm có giá trị nhất đối với tôi trong kỳ thực tập. Điều này giúp tôi có cơ hội tiếp xúc với môi trường làm việc chuyên nghiệp thay vì chỉ học tập thông qua tài liệu trực tuyến hoặc các hoạt động bên ngoài. Việc làm việc trong môi trường này cũng giúp tôi hiểu hơn về không khí làm việc tại một công ty công nghệ và có ý thức nghiêm túc hơn đối với trách nhiệm của bản thân.
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Tôi đánh giá cao việc có một không gian để tập trung học tập và thực hiện những nhiệm vụ được giao. Tuy nhiên, tôi nghĩ sẽ tốt hơn nếu có thêm các hoạt động để thực tập sinh giao lưu, trao đổi ý tưởng và chia sẻ tiến độ công việc với nhau.
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+**2. Sự hỗ trợ từ Mentor / Ban quản lý chương trình**
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Mặc dù tôi không làm việc thường xuyên cùng mentor mỗi ngày, tôi vẫn đánh giá cao sự hỗ trợ mà mình nhận được, đặc biệt trong giai đoạn đầu của kỳ thực tập. Những hướng dẫn ban đầu khá tận tình, giúp tôi hiểu cách bắt đầu và định hướng công việc. Khi có câu hỏi hoặc gặp khó khăn, mentor phản hồi khá nhanh, nhờ đó tôi có thể tiếp tục công việc mà không bị vướng mắc quá lâu.
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Theo tôi, chương trình sẽ hoàn thiện hơn nếu có thêm những buổi trao đổi hoặc kiểm tra tiến độ định kỳ, dù không cần quá dài. Điều này sẽ giúp thực tập sinh nhận được phản hồi, xem xét lại hướng thực hiện và đảm bảo bản thân đang đi đúng lộ trình.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+**6. Chính sách và quyền lợi thực tập**
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+Chương trình thực tập không có trợ cấp tài chính. Tuy nhiên, tôi vẫn nhận thấy nhiều giá trị từ cơ hội được làm việc trực tiếp tại văn phòng AWS, tìm hiểu các công nghệ về Cloud và AI, cũng như tham gia những sự kiện chuyên môn.
 
+Đối với tôi, cơ hội tiếp xúc với môi trường thực tế và được học hỏi là những giá trị quan trọng của chương trình. Tôi nghĩ việc xây dựng lộ trình học tập rõ ràng hơn, tổ chức đánh giá tiến độ định kỳ và bổ sung các hoạt động thực hành sẽ giúp nâng cao trải nghiệm cho những thực tập sinh trong tương lai.
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+---
 
+### Đề xuất và kỳ vọng
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+**Bạn có đề xuất gì để cải thiện trải nghiệm thực tập không?**
+
+Tôi đề xuất chương trình có thêm những buổi trao đổi tiến độ định kỳ giữa thực tập sinh và mentor, kể cả khi chỉ diễn ra trong thời gian ngắn. Điều này sẽ giúp thực tập sinh biết mình có đang đi đúng hướng hay không, đồng thời có cơ hội đặt câu hỏi trước khi những khó khăn trở nên phức tạp hơn.
+
+Bên cạnh đó, việc bổ sung các bài thực hành kỹ thuật và cơ hội trình bày tiến độ dự án sẽ giúp thực tập sinh tự tin hơn và vận dụng tốt hơn những kiến thức đã học.
+
+**Những chia sẻ hoặc nhận xét khác:**
+
+Nhìn chung, tôi trân trọng cơ hội được tham gia chương trình First Cloud AI Journey và trải nghiệm làm việc trực tiếp tại văn phòng AWS. Sự hướng dẫn tận tình của mentor trong giai đoạn đầu, các hoạt động học tập chuyên môn và những sự kiện tôi tham gia đều đóng góp tích cực vào quá trình phát triển của bản thân.
+
+Mặc dù chương trình không có trợ cấp tài chính và tôi không có cơ hội trao đổi hằng ngày với mentor, tôi vẫn đánh giá đây là một trải nghiệm đáng giá nhờ những kiến thức, cơ hội tiếp xúc thực tế và góc nhìn chuyên môn mà mình nhận được. Tôi hy vọng chương trình sẽ tiếp tục duy trì những cơ hội tương tự cho các thực tập sinh trong tương lai, đồng thời từng bước cải thiện hoạt động hướng dẫn và hỗ trợ học tập.

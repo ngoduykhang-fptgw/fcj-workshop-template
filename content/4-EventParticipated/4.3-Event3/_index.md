@@ -16,7 +16,6 @@ The event aimed to help technology students understand how the software developm
 
 - **Durrow Jones**
 - **First Cloud AI Journey (FCAJ)**
-- **Speaker:** The program featured a special mystery speaker. Their identity and professional title have not yet been confirmed in the event information provided.
 
 ### Key Highlights
 

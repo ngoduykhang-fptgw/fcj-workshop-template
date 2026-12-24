@@ -1,46 +1,59 @@
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-12-24
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
+During my internship, I participated in three events related to AWS Cloud, Artificial Intelligence, and modern software development. These experiences helped me connect theoretical knowledge with real-world applications, learn from industry professionals, and gain a better understanding of the technology industry.
 
+### [Event 1 – First Cloud AI Journey Meetup](4.1-Event1/)
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+&emsp;**Event Name:** First Cloud AI Journey Meetup
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+&emsp;**Date:** October 24, 2026
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Role:** Attendee
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Main Activities:** Participated in discussions and knowledge-sharing sessions about AWS Cloud and Artificial Intelligence, including practical applications of cloud technologies, Voice AI, Amazon Bedrock AgentCore, AWS Resource Access Manager, Cloud Security, and AI Agents.
 
-&emsp;**Role:** Attendee  
+&emsp;**Outcomes:** Gained practical insights into AWS Cloud and AI technologies, improved my understanding of their real-world applications, and learned about emerging approaches to building AI-powered solutions.
 
 ---
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 2 – Exploring Technology and Gaining Practical Insights at AWS](4.2-Event2/)
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Event Name:** Exploring Technology and Gaining Practical Insights at AWS with Greenwich Vietnam Students (Workplace Experience)
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Date:** October 26
 
-&emsp;**Role:** Attendee  
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+
+&emsp;**Role:** Greenwich Vietnam student and AWS On-the-Job Training (OJT) intern
+
+&emsp;**Main Activities:** Participated in an AWS Workshop and Company Visit featuring industry insights from Nguyễn Gia Hưng, Head of Solutions Architect for Vietnam and Cambodia at AWS, and Lu Hoan Thien. The event covered practical applications of Artificial Intelligence, Cloud Computing, and Cybersecurity, as well as workplace experiences and career development opportunities.
+
+&emsp;**Outcomes:** Gained a better understanding of how enterprise technologies are applied in real business environments, learned from industry professionals, and gained insights into professional skills, career development, and practical project opportunities during the OJT journey.
 
 ---
 
 ### [Event 3 – The Software Factory](4.3-Event3/)
+
+&emsp;**Event Name:** The Software Factory
+
+&emsp;**Date & Time:** December 19, 2026 – 09:00
+
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+
+&emsp;**Role:** Attendee
+
+&emsp;**Main Activities:** Participated in a technology-focused event exploring the evolution of software engineering with AI. The main topics included AI Agents, Agentic Development, Software Factory, Dark Factory, Systems Thinking, Engineering Judgement, and System Ownership. The event also included knowledge-sharing sessions, discussions, and networking activities.
+
+&emsp;**Outcomes:** Developed a broader understanding of how AI is transforming software development workflows, learned about the importance of engineering judgement and system ownership, and gained new perspectives on the future of AI-assisted software engineering.
+
+---
+
+These three events provided valuable opportunities to strengthen my technical knowledge, improve my understanding of industry practices, and develop professional skills. The knowledge and experiences gained from these activities will support my ongoing internship work and future career development.

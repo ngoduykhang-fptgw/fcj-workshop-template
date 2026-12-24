@@ -16,7 +16,6 @@ Sự kiện được tổ chức nhằm giúp sinh viên công nghệ hiểu rõ
 
 - **Durrow Jones**
 - **First Cloud AI Journey (FCAJ)**
-- **Diễn giả:** Chương trình có phần chia sẻ từ diễn giả bí mật. Danh tính và chức danh chưa được xác nhận trong thông tin sự kiện được cung cấp.
 
 ### Nội dung nổi bật
 
