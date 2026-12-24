@@ -1,126 +1,102 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: Exploring Technology and Real-World Applications at AWS with Greenwich Vietnam Students
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Provide Greenwich Vietnam students with opportunities to experience the professional working environment at Amazon Web Services (AWS).
+- Explore how technologies such as Artificial Intelligence (AI), Cloud Computing, and Cybersecurity are applied in businesses.
+- Help students better understand the knowledge, skills, and mindset required to develop a career in the IT industry.
+- Connect academic knowledge with practical experience through a Workshop and Company Visit.
+- Introduce OJT internship opportunities that allow students to gain professional experience and work with real-world projects.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Nguyễn Gia Hưng** – Head of Solutions Architect, Vietnam & Cambodia, Amazon Web Services (AWS).
+- **Lu Hoan Thien**. - AWS MENTOR MEMBER
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Workplace Experience at Amazon Web Services
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Participated in a Workshop and Company Visit at Amazon Web Services.
+- Had the opportunity to experience a corporate environment and learn about the operations of a leading technology company.
+- Explored the role of Cloud and AI technologies in solving real-world business challenges.
 
-#### Transitioning to modern application architecture – Microservices
+#### Insights into Technology and the IT Industry
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Listened to insights from Nguyễn Gia Hưng about the technology industry and its development trends.
+- Learned how technology solutions are implemented and applied in business environments.
+- Gained a better understanding of the technical knowledge, skills, and mindset required to develop a career in IT.
+- Explored practical applications of AI, Cloud Computing, and Cybersecurity.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Connecting Academic Learning with OJT Experience
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Learned about On-the-Job Training (OJT) internship opportunities at AWS.
+- Gained insights into professional working environments and corporate workflows.
+- Had opportunities to participate in real-world projects and apply academic knowledge to practical tasks.
+- Understood the value of practical experience in developing professional capabilities.
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Technology Knowledge
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Cloud Computing:** Better understood the role of Cloud technology in business operations and problem-solving.
+- **Artificial Intelligence:** Recognized the potential of AI in practical technology solutions.
+- **Cybersecurity:** Understood the importance of security when deploying and operating technology systems.
 
-#### Technical Architecture
+#### Career Orientation in the IT Industry
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- Gained a clearer understanding of the knowledge and skills required in professional environments.
+- Recognized the importance of practical thinking and problem-solving abilities.
+- Developed a broader perspective on career opportunities and professional development in IT.
 
-#### Modernization Strategy
+#### Connecting Academic Knowledge with Practical Experience
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Recognized the difference between learning theoretical concepts and applying them in real working environments.
+- Understood the value of participating in projects and experiencing corporate workflows.
+- Recognized the importance of continuous learning and keeping up with new technologies.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Applying Technical Knowledge:** Connect knowledge of AI, Cloud, and Cybersecurity with tasks during my AWS internship.
+- **Developing Skills:** Proactively improve technical skills, analytical thinking, and problem-solving abilities.
+- **Gaining Practical Experience:** Apply academic knowledge to tasks and projects in a professional environment.
+- **Career Development:** Identify the knowledge and skills that I need to continue developing in the IT industry.
+- **Continuous Learning:** Follow technology trends and actively explore new solutions.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Participating in this program as both a Greenwich Vietnam student and an AWS intern allowed me to view corporate engagement from both academic and professional perspectives.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Perspective as a Greenwich Vietnam Student
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- Had the opportunity to experience the working environment of a major technology company.
+- Expanded my understanding of how AI, Cloud, and Cybersecurity are applied in businesses.
+- Better understood the connection between academic knowledge and the practical requirements of the IT industry.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Perspective as an AWS Intern
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Gained additional insights into the professional working environment of Cloud Computing.
+- Recognized the importance of applying technical knowledge to real-world tasks.
+- Became more motivated to learn proactively, improve my skills, and develop my technical capabilities during the internship.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+#### Lessons Learned
 
-#### Some event photos
-*Add your event photos here*  
+- Technical knowledge needs to be combined with practical experience to develop professional capabilities.
+- Understanding how technologies are applied in businesses helps make learning more effective and career-oriented.
+- Technical skills, problem-solving abilities, and adaptability are all important in the IT industry.
+- Corporate visits and OJT programs provide opportunities to gradually turn academic knowledge into professional experience.
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+### Some Event Photos
+![AWS Company Visit Event](/images/event2.jpg)
+
+[Add event photos here]
+
+> Overall, the Workshop and Company Visit at Amazon Web Services was a valuable opportunity to connect academic knowledge with real-world working environments. Participating as both a Greenwich Vietnam student and an AWS intern gave me broader insights into the technology industry, a better understanding of business expectations, and clearer direction for my professional development.

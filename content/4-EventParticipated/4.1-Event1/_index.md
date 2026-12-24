@@ -1,126 +1,123 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-10-24
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: First Cloud AI Journey Meetup
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share practical knowledge and real-world applications of AWS Cloud and Artificial Intelligence (AI).
+- Introduce modern AWS services for AI development and Cloud security.
+- Explore how AI Agents can support software development and business operations.
+- Provide opportunities to learn from industry experts and connect with the AWS community.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Kiệt Trần** – Revve AI
+- **Long Huỳnh** – Styl Solution
+- **Thịnh Nguyễn** – Styl Solution
+- **Xuân An** – Leader, AWS Student Builder Group HCMUTE
+- **Khoa Kiều** – Tech Lead, ACB
+- **Nghi Danh** – AWS Community Builder
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Hear, Think, Speak – Building a Vietnamese Voice-AI Contact Center on AWS
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Learned about the architecture of a Vietnamese Voice AI contact center built on AWS.
+- Explored how Voice AI can automate customer interactions and interview processes.
+- Watched a practical demonstration of an AI-powered phone interview for a Cloud Engineer position.
 
-#### Transitioning to modern application architecture – Microservices
+#### AWS Resource Access Manager
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Learned how to share AWS resources across multiple accounts within an AWS Organization.
+- Explored centralized resource management and governance.
+- Understood the role of IAM Policies and Service Control Policies (SCPs) in managing access permissions.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### AWS Penetration Testing and Security Automation
 
-#### Domain-Driven Design (DDD)
+- Learned about AWS Continuum and Security Agent for Cloud security testing.
+- Explored how Terraform code can be reviewed to identify potential security issues.
+- Learned how automated security checks can be integrated into GitLab and GitHub Pull Requests.
+- Understood the importance of security testing before application deployment.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Amazon Bedrock AgentCore
 
-#### Event-Driven Architecture
+- Explored Amazon Bedrock AgentCore and its role in building AI Agents for production environments.
+- Learned about key components, including Agent Runtime and Agent Memory.
+- Understood the differences between short-term and long-term memory management for AI Agents.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### Kiro Crew
 
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Learned how AI Agents can support code reviews and system monitoring.
+- Explored Artifacts and Context Window management.
+- Learned about Auto Compact and strategies for optimizing context and token usage.
+- Understood the importance of Memory Management and Security Guardrails in protecting infrastructure and sensitive information.
 
 ### Key Takeaways
 
-#### Design Mindset
+#### AWS Cloud and System Architecture
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Resource Management:** Understood how AWS resources can be shared and managed across multiple accounts.
+- **Access Control:** Recognized the importance of IAM Policies and SCPs in managing permissions.
+- **Cloud Security:** Learned how automated security checks can be incorporated into software development workflows.
 
-#### Technical Architecture
+#### Artificial Intelligence and AI Agents
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- **Voice AI:** Understood how voice-based AI can improve customer interactions.
+- **AgentCore:** Explored the components required to build and operate AI Agents.
+- **Memory Management:** Learned how AI Agents handle short-term and long-term information.
+- **AI Development Tools:** Discovered how Kiro Crew can support software development and system operations.
 
-#### Modernization Strategy
+#### Security and Development Processes
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Learned the importance of integrating security checks into software development workflows.
+- Understood the need to review infrastructure configurations before deployment.
+- Recognized the role of security guardrails in preventing unintended infrastructure changes and sensitive information exposure.
+- Explored ways to manage AI context and memory more effectively.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Learning AWS Services:** Apply knowledge of resource management and access control to future Cloud projects.
+- **Improving Cloud Security:** Explore automated security testing during application development and deployment.
+- **Developing AI Agents:** Continue researching Amazon Bedrock AgentCore and its practical applications.
+- **Using AI Development Tools:** Explore tools such as Kiro to support code reviews and improve development workflows.
+- **Continuous Learning:** Continue learning AWS and AI through hands-on projects and community activities.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+#### Learning from Experienced Speakers
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+- Gained practical insights from speakers working in Cloud Computing, AI development, and system security.
+- Learned how AWS services and AI technologies are applied in business environments.
+- Updated my understanding of technology trends through technical presentations and live demonstrations.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+#### Technical Knowledge and Practical Exposure
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+- Explored methods for building Voice AI applications on AWS.
+- Learned about Cloud resource sharing and access management.
+- Gained insights into automated security testing and infrastructure protection.
+- Discovered the architecture and memory management approaches of AI Agents.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+#### Networking and Discussions
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Had the opportunity to interact with speakers and other participants in the AWS community.
+- Exchanged knowledge and gained different perspectives on Cloud Computing and Artificial Intelligence.
+- Improved my ability to learn technical concepts through discussions with experienced professionals.
 
-#### Some event photos
-*Add your event photos here*  
+#### Lessons Learned
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+- Cloud solutions should prioritize security, governance, and resource management from the beginning.
+- AI Agents require an appropriate runtime environment, memory management, and security mechanisms.
+- Automation can improve software development efficiency and Cloud security operations.
+- Keeping up with new technologies requires continuous learning and practical experience.
+
+### Some Event Photos
+
+![First Cloud AI Journey Meetup](/images/event%201.jpg)
+
+> Overall, the First Cloud AI Journey Meetup provided valuable technical knowledge and practical perspectives on AWS Cloud and Artificial Intelligence. It also offered an opportunity to connect with the technology community and better understand how these technologies are applied in real-world projects.

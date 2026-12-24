@@ -1,125 +1,101 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Sự kiện 2"
+date: 2026-10-26
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Báo cáo tổng kết: Khám phá công nghệ, tiếp cận thực tiễn tại AWS cùng sinh viên Greenwich Việt Nam
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Mục tiêu sự kiện
 
-### Mục Đích Của Sự Kiện
+- Tạo cơ hội để sinh viên Greenwich Việt Nam tiếp cận môi trường làm việc thực tế tại Amazon Web Services (AWS).
+- Tìm hiểu cách các công nghệ như Artificial Intelligence (AI), Cloud Computing và Cybersecurity được ứng dụng trong doanh nghiệp.
+- Giúp sinh viên hiểu rõ hơn về kiến thức, kỹ năng và tư duy cần thiết để phát triển trong lĩnh vực Công nghệ thông tin.
+- Kết nối kiến thức học thuật với trải nghiệm thực tiễn thông qua hoạt động Workshop và Company Visit.
+- Giới thiệu cơ hội thực tập OJT, giúp sinh viên làm quen với môi trường làm việc chuyên nghiệp và các dự án thực tế.
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### Diễn giả
 
-### Danh Sách Diễn Giả
+- **Nguyễn Gia Hưng** – Head of Solutions Architect, Vietnam & Cambodia, Amazon Web Services (AWS).
+- **Lu Hoan Thien**. - Thành viên - Mentor AWS 
+### Nội dung nổi bật
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+#### Trải nghiệm doanh nghiệp tại Amazon Web Services
 
-### Nội Dung Nổi Bật
+- Tham gia chương trình Workshop và Company Visit tại Amazon Web Services.
+- Có cơ hội tiếp cận môi trường doanh nghiệp và tìm hiểu cách một công ty công nghệ hàng đầu hoạt động.
+- Tìm hiểu vai trò của công nghệ Cloud và AI trong việc giải quyết các bài toán thực tế của doanh nghiệp.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Chia sẻ về công nghệ và ngành IT
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- Lắng nghe chia sẻ từ anh Nguyễn Gia Hưng về tình hình và xu hướng phát triển của ngành công nghệ.
+- Tìm hiểu cách các giải pháp công nghệ được triển khai và ứng dụng trong môi trường doanh nghiệp.
+- Hiểu thêm về những kiến thức chuyên môn, kỹ năng và tư duy cần thiết để phát triển trong lĩnh vực IT.
+- Tiếp cận các ứng dụng thực tế của AI, Cloud Computing và Cybersecurity.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Kết nối giữa học tập và thực tiễn thông qua OJT
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- Tìm hiểu cơ hội tham gia chương trình thực tập On-the-Job Training (OJT) tại AWS.
+- Tiếp cận môi trường làm việc chuyên nghiệp và quy trình làm việc trong doanh nghiệp.
+- Có cơ hội tham gia các dự án thực tế và vận dụng kiến thức đã học vào công việc.
+- Hiểu rõ hơn vai trò của trải nghiệm thực tế trong quá trình phát triển năng lực nghề nghiệp.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### Những kiến thức và kinh nghiệm thu được
 
-#### Domain-Driven Design (DDD)
+#### Kiến thức về công nghệ
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- **Cloud Computing:** Hiểu thêm về vai trò của công nghệ Cloud trong hoạt động và giải quyết các bài toán của doanh nghiệp.
+- **Artificial Intelligence:** Nhận thức được tiềm năng ứng dụng AI trong các giải pháp công nghệ thực tế.
+- **Cybersecurity:** Hiểu tầm quan trọng của bảo mật trong quá trình triển khai và vận hành hệ thống công nghệ.
 
-#### Event-Driven Architecture
+#### Định hướng nghề nghiệp trong ngành IT
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- Hiểu rõ hơn về yêu cầu kiến thức và kỹ năng trong môi trường doanh nghiệp.
+- Nhận thức được tầm quan trọng của tư duy thực tiễn và khả năng giải quyết vấn đề.
+- Có thêm góc nhìn về công việc và định hướng phát triển trong lĩnh vực Công nghệ thông tin.
 
-#### Compute Evolution
+#### Kết nối kiến thức học thuật với thực tế
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- Nhận thấy sự khác biệt giữa việc học lý thuyết và vận dụng kiến thức vào công việc thực tế.
+- Hiểu được giá trị của việc tham gia dự án và trải nghiệm môi trường doanh nghiệp.
+- Nhận thức được tầm quan trọng của việc liên tục học hỏi và cập nhật công nghệ mới.
 
-#### Amazon Q Developer
+### Khả năng áp dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Vận dụng kiến thức:** Liên hệ kiến thức về AI, Cloud và Cybersecurity với những nhiệm vụ trong quá trình thực tập tại AWS.
+- **Phát triển kỹ năng:** Chủ động cải thiện kỹ năng chuyên môn, tư duy phân tích và giải quyết vấn đề.
+- **Tiếp cận thực tế:** Vận dụng kiến thức đã học vào các nhiệm vụ và dự án trong môi trường làm việc.
+- **Định hướng phát triển:** Xác định những kiến thức và kỹ năng cần tiếp tục trau dồi để phát triển trong ngành IT.
+- **Học hỏi liên tục:** Theo dõi các xu hướng công nghệ và chủ động tìm hiểu những giải pháp mới.
 
-### Những Gì Học Được
+### Trải nghiệm tham gia sự kiện
 
-#### Tư Duy Thiết Kế
+Tham gia chương trình với hai vai trò là sinh viên Greenwich Việt Nam và thực tập sinh tại AWS giúp tôi có cơ hội nhìn nhận hoạt động kết nối doanh nghiệp từ cả góc độ học tập và trải nghiệm nghề nghiệp.
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Góc nhìn từ một sinh viên Greenwich Việt Nam
 
-#### Kiến Trúc Kỹ Thuật
+- Có cơ hội tiếp cận môi trường làm việc thực tế tại một doanh nghiệp công nghệ lớn.
+- Mở rộng kiến thức về cách AI, Cloud và Cybersecurity được ứng dụng trong doanh nghiệp.
+- Hiểu rõ hơn mối liên hệ giữa kiến thức được học tại trường và yêu cầu thực tế của ngành IT.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+#### Góc nhìn từ một thực tập sinh AWS
 
-#### Chiến Lược Hiện Đại Hóa
+- Có thêm góc nhìn về môi trường làm việc chuyên nghiệp trong lĩnh vực Cloud Computing.
+- Nhận thức rõ hơn tầm quan trọng của việc vận dụng kiến thức vào công việc thực tế.
+- Có thêm động lực để chủ động học hỏi, cải thiện kỹ năng và phát triển năng lực chuyên môn trong quá trình thực tập.
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+#### Bài học kinh nghiệm
 
-### Ứng Dụng Vào Công Việc
+- Kiến thức chuyên ngành cần được kết hợp với thực hành để tạo ra năng lực làm việc thực tế.
+- Việc hiểu cách công nghệ được ứng dụng trong doanh nghiệp giúp định hướng quá trình học tập hiệu quả hơn.
+- Kỹ năng chuyên môn, tư duy giải quyết vấn đề và khả năng thích nghi đều quan trọng đối với người làm trong ngành IT.
+- Trải nghiệm doanh nghiệp và chương trình OJT là cơ hội để từng bước chuyển hóa kiến thức thành kinh nghiệm nghề nghiệp.
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+### Một số hình ảnh tại sự kiện
+![Hình ảnh sự kiện AWS Company Visit](/images/event2.jpg)
 
-### Trải nghiệm trong event
+[Thêm hình ảnh sự kiện tại đây]
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> Nhìn chung, chương trình Workshop và Company Visit tại Amazon Web Services là cơ hội ý nghĩa giúp tôi kết nối kiến thức học thuật với môi trường làm việc thực tế. Với vai trò vừa là sinh viên Greenwich Việt Nam vừa là thực tập sinh AWS, tôi có thêm góc nhìn về ngành công nghệ, hiểu rõ hơn yêu cầu của doanh nghiệp và có định hướng cụ thể hơn cho quá trình phát triển nghề nghiệp.
