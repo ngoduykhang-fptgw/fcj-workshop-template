@@ -24,7 +24,7 @@ chapter: false
 
 &emsp; **Internship Program:** First Cloud AI Journey (FCAJ)
 
-&emsp; **Internship Duration:** [To be updated]
+&emsp; **Internship Duration:** 03 October 2026 – 31 December 2026
 
 ![Your avatar](/fcj-workshop-template/images/avatar.png)
 
