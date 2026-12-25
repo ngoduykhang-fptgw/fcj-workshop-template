@@ -16,6 +16,6 @@ This article explores AWS Fault Injection Service (AWS FIS), a managed service t
 
 This article introduces AWS Ground Station, a managed service that provides ground station infrastructure for satellite communication. It covers the overall architecture, operational workflow, infrastructure choices, practical applications, and important considerations when receiving and processing satellite data through AWS.
 
-### [Blog 3 - ...](3.3-Blog3/)
+### [Blog 3 - AMAZON BRAKET: ACCESSING QUANTUM COMPUTING ON THE CLOUD](3.3-Blog3/)
 
-Content to be updated.
+This article explores Amazon Braket, an AWS service that provides access to quantum computing technologies through the cloud. It explains the overall architecture, the workflow for developing and running quantum tasks, and how users can work with quantum simulators and quantum processing units (QPUs). It also discusses device selection, practical applications, and important considerations when using quantum computing resources.

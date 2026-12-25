@@ -16,6 +16,6 @@ Bài viết tìm hiểu AWS Fault Injection Service (AWS FIS), một dịch vụ
 
 Bài viết giới thiệu AWS Ground Station, dịch vụ được quản lý cung cấp hạ tầng trạm mặt đất để giao tiếp với vệ tinh. Nội dung trình bày kiến trúc tổng thể, quy trình hoạt động, lựa chọn hạ tầng, ứng dụng thực tế và những lưu ý quan trọng khi thu nhận, xử lý dữ liệu vệ tinh trên AWS.
 
-### [Blog 3 - ...](3.3-Blog3/)
+### [Blog 3 - AMAZON BRAKET: TIẾP CẬN TÍNH TOÁN LƯỢNG TỬ TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY](3.3-Blog3/)
 
-Nội dung đang được cập nhật.
+Bài viết tìm hiểu Amazon Braket, dịch vụ của AWS cung cấp khả năng tiếp cận các công nghệ tính toán lượng tử thông qua nền tảng đám mây. Nội dung trình bày kiến trúc tổng thể, quy trình phát triển và thực thi các tác vụ lượng tử, cũng như cách sử dụng trình mô phỏng lượng tử và bộ xử lý lượng tử (QPU). Bài viết cũng đề cập đến việc lựa chọn thiết bị, các ứng dụng thực tiễn và những lưu ý quan trọng khi sử dụng tài nguyên tính toán lượng tử.
