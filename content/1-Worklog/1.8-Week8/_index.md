@@ -1,28 +1,23 @@
 ---
 title: "Week 8 Worklog"
-date: 2026-11-25
+date: 2026-12-05
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-## Weekly Focus
-Studying the intent-extraction component, refining prompts, and reviewing structured output through local testing.
+## Week 8 Objectives
+Continue reviewing prompt behavior, output consistency, and the interpretation of Vietnamese user requirements.
 
-## Activities
-- Analyzed the `fabric-intent-extractor` repository and its Java 21 / Maven project structure.
-- Studied the proposed Llama 3.2 Instruct 3B Q4_K_M local workflow and communication with llama.cpp.
-- Reviewed the use of Jackson and JSON Schema concepts for processing and validating structured output.
-- Refined the prompt list and output-field definitions based on the project's fabric-recommendation requirements.
-- Executed a local compile/run flow and observed an HTTP 200 response from the chat-completion endpoint.
-- Tested a Vietnamese fabric-related request involving fabric type, season, material, and a price condition.
-- Identified an interpretation issue: the phrase “trên 200000” was represented as a target price instead of a lower-bound condition.
+## Tasks to be carried out this week
 
-## Learning and Progress
-- Gained practical exposure to Java/Maven execution and local API testing.
-- Improved understanding of prompt refinement and Vietnamese intent extraction.
-- Recognized the need to align prompt instructions, JSON output fields, and numerical conditions.
-- Learned that a successful HTTP response does not necessarily mean the extracted meaning is correct.
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Monday, 07/12/2026 | Continued reviewing the prompt draft and structured output requirements for FabricAdvisor AI. | 07/12/2026 | 07/12/2026 | AI prompt draft and output-field notes |
+| Tuesday, 08/12/2026 | Revisited the intent-extraction issue observed during local testing, particularly numerical price conditions. | 08/12/2026 | 08/12/2026 | Local test notes |
+| Wednesday, 09/12/2026 | Reviewed how fabric type, material, season, preferences, and budget could be represented consistently. | 09/12/2026 | 09/12/2026 | FabricAdvisor AI requirements |
+| Thursday, 10/12/2026 | Considered additional Vietnamese examples to identify ambiguous expressions and clarify prompt instructions. | 10/12/2026 | 10/12/2026 | Prompt research notes |
+| Friday, 11/12/2026 | Reviewed greater-than, less-than, and price-range conditions as cases requiring careful interpretation. | 11/12/2026 | 11/12/2026 | Prompt research notes |
 
-## Reflection
-The local test provided a concrete case for further prompt refinement and output validation. It did not establish that the complete AI workflow was finished.
+## Week 8 Achievements
+Continued research on prompt behavior and Vietnamese intent interpretation. Organized examples and outstanding questions related to numerical conditions and structured output. The work focused on reviewing possible improvements; it did not claim that all extraction issues had been resolved.

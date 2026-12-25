@@ -1,25 +1,25 @@
 ---
 title: "Week 7 Worklog"
-date: 2026-11-18
+date: 2026-11-26
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-## Weekly Focus
-Analyzing the AI application architecture and preparing the first draft of the prompt system.
+## Week 7 Objectives
+Study the intent-extraction component, refine the prompt list and output fields, and review local testing observations.
 
-## Activities
-- Continued reviewing the FabricAdvisor AI architecture, including Java 21, Spring Boot, SQLite, and local model execution through llama.cpp.
-- Examined the roles assigned to the Gemma 3 4B model and Qwen 2.5 7B evaluator in the reviewed project design.
-- Studied the user requirements and fabric attributes that the recommendation workflow needs to interpret.
-- Prepared the first draft of the AI prompt system based on the project's intended fabric-recommendation workflow.
-- Considered how prompts should preserve user intent and provide information that can be represented in structured output fields.
+## Tasks to be carried out this week
 
-## Learning and Progress
-- Improved understanding of the relationship between application architecture, AI models, and user-request processing.
-- Established an initial prompt structure based on the project's functional requirements.
-- Identified areas that needed further refinement and testing.
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Thursday, 26/11/2026 | Analyzed the fabric-intent-extractor repository and its Java 21 and Maven project structure. | 26/11/2026 | 26/11/2026 | fabric-intent-extractor repository |
+| Friday, 27/11/2026 | Studied the proposed Llama 3.2 Instruct 3B Q4_K_M local workflow and communication with llama.cpp. | 27/11/2026 | 27/11/2026 | [llama.cpp repository](https://github.com/ggml-org/llama.cpp) |
+| Monday, 30/11/2026 | Reviewed the use of Jackson for processing JSON data in Java. | 30/11/2026 | 30/11/2026 | [Jackson documentation](https://github.com/FasterXML/jackson) |
+| Tuesday, 01/12/2026 | Studied JSON Schema concepts for describing and validating structured output. | 01/12/2026 | 01/12/2026 | [JSON Schema documentation](https://json-schema.org/learn) |
+| Wednesday, 02/12/2026 | Refined the prompt list and output-field definitions based on fabric-recommendation requirements. | 02/12/2026 | 02/12/2026 | Prompt list and output-field notes |
+| Thursday, 03/12/2026 | Executed a local compile and run flow and observed an HTTP 200 response from the chat-completion endpoint. | 03/12/2026 | 03/12/2026 | Local test notes and fabric-intent-extractor |
+| Friday, 04/12/2026 | Tested a Vietnamese fabric-related request and recorded an issue with the interpretation of the phrase “trên 200000”. | 04/12/2026 | 04/12/2026 | Local test notes |
 
-## Reflection
-The prompt system was at the draft and research stage. Further refinement and validation were still required.
+## Week 7 Achievements
+Refined the prompt list and structured output definitions, and gained practical exposure to local Java/Maven execution and API testing. One test showed that “trên 200000” was interpreted as a target price rather than a lower-bound condition. An HTTP 200 response did not establish semantic correctness or completion of the full AI workflow.

@@ -24,24 +24,20 @@ Trong tháng cuối, tôi tiếp tục nghiên cứu các nội dung liên quan 
 
 **Tuần 1:** [Làm quen với môi trường thực tập và AWS](1.1-week1/)
 
-**Tuần 2:** [Nghiên cứu các dịch vụ AWS cơ bản](1.2-week2/)
+**Tuần 2:** [Nghiên cứu dịch vụ AWS và thực hành kết nối mạng Cloud](1.2-week2/)
 
-**Tuần 3:** [Thực hành AWS Site-to-Site VPN](1.3-week3/)
+**Tuần 3:** [Rà soát tài nguyên AWS và quản lý chi phí Cloud](1.3-week3/)
 
-**Tuần 4:** [Rà soát tài nguyên AWS và quản lý chi phí](1.4-week4/)
+**Tuần 4:** [Tìm hiểu tổng quan dự án FabricAdvisor AI](1.4-week4/)
 
-**Tuần 5:** [Tìm hiểu tổng quan dự án FabricAdvisor AI](1.5-week5/)
+**Tuần 5:** [Chuẩn bị dữ liệu vải mẫu và tài liệu bàn giao cơ sở dữ liệu](1.5-week5/)
 
-**Tuần 6:** [Chuẩn bị dữ liệu vải mẫu và tài liệu bàn giao cơ sở dữ liệu](1.6-week6/)
+**Tuần 6:** [Phân tích kiến trúc AI và xây dựng bản nháp hệ thống prompt](1.6-week6/)
 
-**Tuần 7:** [Xây dựng bản nháp đầu tiên của hệ thống prompt AI](1.7-week7/)
+**Tuần 7:** [Hoàn thiện prompt và rà soát dữ liệu đầu ra có cấu trúc](1.7-week7/)
 
-**Tuần 8:** [Hoàn thiện prompt và kiểm tra dữ liệu đầu ra có cấu trúc](1.8-week8/)
+**Tuần 8:** [Tiếp tục nghiên cứu prompt và rà soát các vấn đề đã ghi nhận](1.8-week8/)
 
-**Tuần 9:** [Tiếp tục nghiên cứu prompt và rà soát các vấn đề đã ghi nhận](1.9-week9/)
+**Tuần 9:** [Tổng hợp nghiên cứu dự án và rà soát tài liệu](1.9-week9/)
 
-**Tuần 10:** [Quan sát và đánh giá kết quả xử lý yêu cầu](1.10-week10/)
-
-**Tuần 11:** [Tiếp tục nghiên cứu và rà soát giải pháp](1.11-week11/)
-
-**Tuần 12:** [Tổng hợp tài liệu và hoàn thiện báo cáo thực tập](1.12-week12/)
+**Tuần 10:** [Hoàn thiện tài liệu và báo cáo thực tập](1.10-week10/)

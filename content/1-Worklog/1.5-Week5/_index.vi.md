@@ -1,25 +1,24 @@
 ---
 title: "Worklog Tuần 5"
-date: 2026-11-04
+date: 2026-11-08
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-## Trọng tâm trong tuần
-Rà soát cấu trúc ứng dụng FabricAdvisor AI hiện có và tìm hiểu luồng dữ liệu chính.
+## Mục tiêu tuần 5
+Chuẩn bị dữ liệu vải mẫu và tài liệu cơ sở dữ liệu hỗ trợ quá trình bàn giao dự án.
 
-## Công việc thực hiện
-- Rà soát repository và quy trình hoạt động hiện có của FabricAdvisor AI.
-- Tìm hiểu cấu trúc backend Java 21, Spring Boot, lớp dữ liệu SQLite và phương thức chạy AI cục bộ.
-- Theo dõi mối liên hệ dự kiến giữa yêu cầu người dùng, xử lý ý định bằng AI, logic backend và truy xuất dữ liệu vải.
-- Đối chiếu cấu trúc ứng dụng hiện có với kiến trúc và mục tiêu chức năng trong đề xuất dự án.
-- Xác định các thuộc tính vải và yêu cầu tích hợp có liên quan đến quy trình tư vấn.
+## Công việc cần thực hiện trong tuần
 
-## Kiến thức và tiến độ
-- Cải thiện kỹ năng đọc hiểu codebase có sẵn và nhận diện trách nhiệm của từng module.
-- Hiểu rõ hơn mối quan hệ giữa backend, xử lý AI và dữ liệu vải được lưu trữ.
-- Tạo cơ sở kỹ thuật cho các công việc tiếp theo liên quan đến prompt và dữ liệu đầu ra có cấu trúc.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Hai, 09/11/2026 | Rà soát yêu cầu thông tin vải và cấu trúc lớp dữ liệu SQLite hiện có. | 09/11/2026 | 09/11/2026 | [SQLite documentation](https://www.sqlite.org/docs.html) |
+| Thứ Ba, 10/11/2026 | Chuẩn bị cơ sở dữ liệu SQLite bàn giao gồm 14 bản ghi vải mẫu. | 10/11/2026 | 10/11/2026 | Project SQLite database |
+| Thứ Tư, 11/11/2026 | Rà soát cấu trúc và các thông tin được biểu diễn trong những bản ghi vải mẫu. | 11/11/2026 | 11/11/2026 | Project SQLite database |
+| Thứ Năm, 12/11/2026 | Cập nhật các nội dung code và cấu hình liên quan khi cần thiết để phục vụ bàn giao. *(Làm việc tại nhà)* | 12/11/2026 | 12/11/2026 | FabricAdvisor AI project repository |
+| Thứ Sáu, 13/11/2026 | Cập nhật README của dự án với các thông tin liên quan đến cơ sở dữ liệu và thiết lập. | 13/11/2026 | 13/11/2026 | Project README |
+| Thứ Hai, 16/11/2026 | Tạo DATABASE_HANDOVER.md để mô tả cấu trúc cơ sở dữ liệu và thông tin bàn giao. | 16/11/2026 | 16/11/2026 | DATABASE_HANDOVER.md |
 
-## Tự đánh giá
-Cần thêm thời gian để hiểu các phụ thuộc giữa những module hiện có trước khi thực hiện thay đổi hoặc đánh giá tích hợp.
+## Kết quả đạt được trong tuần 5
+Chuẩn bị cơ sở dữ liệu SQLite bàn giao gồm 14 bản ghi vải mẫu và tạo tài liệu hướng dẫn liên quan. Cập nhật thông tin dự án và chia sẻ tài liệu để rà soát. Phía tiếp nhận vẫn cần xác minh nội dung bàn giao; chưa xem đây là tích hợp hoàn chỉnh.

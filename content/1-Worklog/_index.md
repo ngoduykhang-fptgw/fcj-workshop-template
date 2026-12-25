@@ -18,30 +18,26 @@ In the following stage, I studied the objectives, architecture, and user request
 
 I also explored a user intent extraction project using Java and a locally running language model, and recorded an issue related to interpreting price conditions in Vietnamese requests.
 
-During the final month, I continued researching prompt design and data processing while collaborating with team members to consolidate documentation, review the project materials, and complete the internship report.
+During the final month, I continued researching prompt design and data processing while collaborating with team members to consolidate documentation, review project materials, and complete the internship report.
 
 ## Weekly Worklog
 
 **Week 1:** [Getting Familiar with the Internship and AWS](1.1-week1/)
 
-**Week 2:** [Researching Fundamental AWS Services](1.2-week2/)
+**Week 2:** [Researching AWS Services and Practicing Cloud Networking](1.2-week2/)
 
-**Week 3:** [Practicing AWS Site-to-Site VPN](1.3-week3/)
+**Week 3:** [Reviewing AWS Resources and Cloud Cost Management](1.3-week3/)
 
-**Week 4:** [Reviewing AWS Resources and Cost Management](1.4-week4/)
+**Week 4:** [Understanding the FabricAdvisor AI Project](1.4-week4/)
 
-**Week 5:** [Understanding the FabricAdvisor AI Project](1.5-week5/)
+**Week 5:** [Preparing Sample Fabric Data and Database Handover](1.5-week5/)
 
-**Week 6:** [Preparing Sample Fabric Data and Database Handover](1.6-week6/)
+**Week 6:** [Analyzing the AI Architecture and Drafting the Prompt System](1.6-week6/)
 
-**Week 7:** [Preparing the First Draft of the AI Prompt System](1.7-week7/)
+**Week 7:** [Refining Prompts and Reviewing Structured Output](1.7-week7/)
 
-**Week 8:** [Refining Prompts and Testing Structured Output](1.8-week8/)
+**Week 8:** [Continuing Prompt Research and Reviewing Identified Issues](1.8-week8/)
 
-**Week 9:** [Continuing Prompt Research and Reviewing Identified Issues](1.9-week9/)
+**Week 9:** [Consolidating Project Research and Reviewing Documentation](1.9-week9/)
 
-**Week 10:** [Reviewing and Evaluating Request Processing Results](1.10-week10/)
-
-**Week 11:** [Continuing Research and Reviewing the Proposed Solution](1.11-week11/)
-
-**Week 12:** [Consolidating Documentation and Completing the Internship Report](1.12-week12/)
+**Week 10:** [Final Documentation and Internship Report Completion](1.10-week10/)

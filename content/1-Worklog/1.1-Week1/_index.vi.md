@@ -6,19 +6,18 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-## Trọng tâm trong tuần
-Làm quen với môi trường thực tập tại FCJ Vietnam và tìm hiểu cách thức làm việc của nhóm.
+## Mục tiêu tuần 1
+Tìm hiểu môi trường thực tập, quy trình làm việc của nhóm và bối cảnh ứng dụng ban đầu của các giải pháp Cloud.
 
-## Công việc thực hiện
-- Làm quen với các thành viên FCJ Vietnam, quy trình làm việc của nhóm và các quy định tại nơi thực tập.
-- Bắt đầu tìm hiểu nhu cầu doanh nghiệp và các yếu tố thúc đẩy việc ứng dụng dịch vụ điện toán đám mây.
-- Quan sát cách nhóm gồm năm thành viên trao đổi thông tin, thu thập tài liệu kỹ thuật và tổ chức ghi chú liên quan đến dự án.
-- Bước đầu tìm hiểu mối liên hệ giữa công nghệ Cloud, AI và định hướng của dự án FabricAdvisor AI.
+## Công việc cần thực hiện trong tuần
 
-## Kiến thức và tiến độ
-- Cải thiện kỹ năng giao tiếp và phối hợp trong môi trường làm việc.
-- Nhận thức được tầm quan trọng của việc ghi chú kỹ thuật có cấu trúc và lưu lại công việc rõ ràng.
-- Bước đầu hiểu bối cảnh ứng dụng của các giải pháp dựa trên Cloud.
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+|---|---|---|---|---|
+| Thứ Hai, 05/10/2026 | Làm quen với FCJ Vietnam, các thành viên trong nhóm, quy trình làm việc và những quy định trong thời gian thực tập. | 05/10/2026 | 05/10/2026 | FCJ onboarding information and team notes |
+| Thứ Ba, 06/10/2026 | Tìm hiểu cách nhóm trao đổi thông tin và thu thập tài liệu kỹ thuật. | 06/10/2026 | 06/10/2026 | Team working notes |
+| Thứ Tư, 07/10/2026 | Nghiên cứu nhu cầu doanh nghiệp và các yếu tố thúc đẩy việc ứng dụng dịch vụ điện toán đám mây. | 07/10/2026 | 07/10/2026 | [AWS Cloud overview](https://aws.amazon.com/what-is-cloud-computing/) |
+| Thứ Năm, 08/10/2026 | Quan sát cách nhóm tổ chức thông tin dự án và ghi chú kỹ thuật. | 08/10/2026 | 08/10/2026 | Team working notes |
+| Thứ Sáu, 09/10/2026 | Bước đầu tìm hiểu mối liên hệ giữa công nghệ Cloud, giải pháp AI và định hướng dự án FabricAdvisor AI. | 09/10/2026 | 09/10/2026 | FabricAdvisor AI project proposal |
 
-## Tự đánh giá
-Trong giai đoạn đầu, ưu tiên chính là làm quen môi trường làm việc và nắm bắt bối cảnh dự án trước khi đi sâu vào nghiên cứu kỹ thuật.
+## Kết quả đạt được trong tuần 1
+Làm quen với môi trường thực tập, cách phối hợp trong nhóm và bối cảnh ứng dụng các giải pháp Cloud. Hình thành hiểu biết ban đầu về dự án trước khi chuyển sang nghiên cứu kỹ thuật chuyên sâu hơn.
