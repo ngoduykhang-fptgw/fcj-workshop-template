@@ -118,6 +118,6 @@ pre: " <b> 4.1. </b> "
 
 ### Some Event Photos
 
-![First Cloud AI Journey Meetup](/images/event%201.jpg)
+![First Cloud AI Journey Meetup](/fcj-workshop-template/images/event%201.jpg)
 
 > Overall, the First Cloud AI Journey Meetup provided valuable technical knowledge and practical perspectives on AWS Cloud and Artificial Intelligence. It also offered an opportunity to connect with the technology community and better understand how these technologies are applied in real-world projects.

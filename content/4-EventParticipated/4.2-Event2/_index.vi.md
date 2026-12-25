@@ -94,7 +94,7 @@ Tham gia chương trình với hai vai trò là sinh viên Greenwich Việt Nam 
 - Trải nghiệm doanh nghiệp và chương trình OJT là cơ hội để từng bước chuyển hóa kiến thức thành kinh nghiệm nghề nghiệp.
 
 ### Một số hình ảnh tại sự kiện
-![Hình ảnh sự kiện AWS Company Visit](/images/event2.jpg)
+![Hình ảnh sự kiện AWS Company Visit](/fcj-workshop-template/images/event2.jpg)
 
 [Thêm hình ảnh sự kiện tại đây]
 

@@ -60,7 +60,7 @@ Sự kiện mang đến góc nhìn về tương lai của ngành phát triển p
 Bên cạnh kiến thức chuyên môn, hoạt động hỏi đáp và networking cũng là cơ hội để trao đổi, mở rộng kết nối với cộng đồng công nghệ.
 
 ### Một số hình ảnh tại sự kiện
-![AWS Company Visit Event](/images/event3-2.jpg)
-![AWS Company Visit Event](/images/event3-3.jpg)
-![AWS Company Visit Event](/images/event3-1.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-2.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-3.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-1.jpg)
 > Sự kiện giúp mở rộng góc nhìn về vai trò của kỹ sư phần mềm trong kỷ nguyên AI, nơi năng lực tư duy, đánh giá kỹ thuật và làm chủ hệ thống ngày càng trở nên quan trọng.

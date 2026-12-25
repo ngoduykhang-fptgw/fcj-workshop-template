@@ -60,8 +60,8 @@ The event provided valuable perspectives on the future of software engineering a
 In addition to technical knowledge, the Q&A and networking activities offered opportunities to exchange ideas and connect with the technology community.
 
 ### Some Event Photos
-![AWS Company Visit Event](/images/event3-2.jpg)
-![AWS Company Visit Event](/images/event3-3.jpg)
-![AWS Company Visit Event](/images/event3-1.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-2.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-3.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event3-1.jpg)
 
 > The event provided a broader perspective on the role of software engineers in the AI era, where critical thinking, engineering judgement, and system ownership are becoming increasingly important.

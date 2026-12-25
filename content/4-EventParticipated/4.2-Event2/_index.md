@@ -95,7 +95,7 @@ Participating in this program as both a Greenwich Vietnam student and an AWS int
 - Corporate visits and OJT programs provide opportunities to gradually turn academic knowledge into professional experience.
 
 ### Some Event Photos
-![AWS Company Visit Event](/images/event2.jpg)
+![AWS Company Visit Event](/fcj-workshop-template/images/event2.jpg)
 
 [Add event photos here]
 

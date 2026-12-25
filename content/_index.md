@@ -26,7 +26,7 @@ chapter: false
 
 &emsp; **Internship Duration:** [To be updated]
 
-![Your avatar](/images/avatar.png)
+![Your avatar](/fcj-workshop-template/images/avatar.png)
 
 
 

@@ -120,6 +120,6 @@ Tham gia **First Cloud AI Journey Meetup** là cơ hội giúp tôi mở rộng 
 
 ### Một số hình ảnh tại sự kiện
 
-![First Cloud AI Journey Meetup](/images/event%201.jpg)
+![First Cloud AI Journey Meetup](/fcj-workshop-template/images/event%201.jpg)
 
 > Nhìn chung, First Cloud AI Journey Meetup đã mang đến nhiều kiến thức kỹ thuật và góc nhìn thực tế về AWS Cloud và Trí tuệ nhân tạo. Sự kiện cũng giúp tôi có cơ hội kết nối với cộng đồng công nghệ và hiểu rõ hơn cách các công nghệ này được ứng dụng trong các dự án thực tế.
