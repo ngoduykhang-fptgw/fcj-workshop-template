@@ -8,6 +8,8 @@ pre: " <b> 3.1. </b> "
 
 # AWS FAULT INJECTION SERVICE: NÂNG CAO KHẢ NĂNG CHỊU LỖI THÔNG QUA CHAOS ENGINEERING CÓ KIỂM SOÁT
 
+![Blog 1](/images/Blog1.jpg)
+
 **Ngày đăng:** 25/12/2026
 
 **Nền tảng đăng tải:** AWS Study Group (Facebook Group)
