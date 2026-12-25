@@ -96,6 +96,5 @@ Tham gia chương trình với hai vai trò là sinh viên Greenwich Việt Nam 
 ### Một số hình ảnh tại sự kiện
 ![Hình ảnh sự kiện AWS Company Visit](/fcj-workshop-template/images/event2.jpg)
 
-[Thêm hình ảnh sự kiện tại đây]
 
 > Nhìn chung, chương trình Workshop và Company Visit tại Amazon Web Services là cơ hội ý nghĩa giúp tôi kết nối kiến thức học thuật với môi trường làm việc thực tế. Với vai trò vừa là sinh viên Greenwich Việt Nam vừa là thực tập sinh AWS, tôi có thêm góc nhìn về ngành công nghệ, hiểu rõ hơn yêu cầu của doanh nghiệp và có định hướng cụ thể hơn cho quá trình phát triển nghề nghiệp.

@@ -97,6 +97,5 @@ Participating in this program as both a Greenwich Vietnam student and an AWS int
 ### Some Event Photos
 ![AWS Company Visit Event](/fcj-workshop-template/images/event2.jpg)
 
-[Add event photos here]
 
 > Overall, the Workshop and Company Visit at Amazon Web Services was a valuable opportunity to connect academic knowledge with real-world working environments. Participating as both a Greenwich Vietnam student and an AWS intern gave me broader insights into the technology industry, a better understanding of business expectations, and clearer direction for my professional development.
