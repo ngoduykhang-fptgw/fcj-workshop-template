@@ -1,55 +1,28 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-25
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
+## Weekly Focus
+Studying the intent-extraction component, refining prompts, and reviewing structured output through local testing.
 
+## Activities
+- Analyzed the `fabric-intent-extractor` repository and its Java 21 / Maven project structure.
+- Studied the proposed Llama 3.2 Instruct 3B Q4_K_M local workflow and communication with llama.cpp.
+- Reviewed the use of Jackson and JSON Schema concepts for processing and validating structured output.
+- Refined the prompt list and output-field definitions based on the project's fabric-recommendation requirements.
+- Executed a local compile/run flow and observed an HTTP 200 response from the chat-completion endpoint.
+- Tested a Vietnamese fabric-related request involving fabric type, season, material, and a price condition.
+- Identified an interpretation issue: the phrase “trên 200000” was represented as a target price instead of a lower-bound condition.
 
-### Week 8 Objectives:
+## Learning and Progress
+- Gained practical exposure to Java/Maven execution and local API testing.
+- Improved understanding of prompt refinement and Vietnamese intent extraction.
+- Recognized the need to align prompt instructions, JSON output fields, and numerical conditions.
+- Learned that a successful HTTP response does not necessarily mean the extracted meaning is correct.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
-
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Week 8 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+## Reflection
+The local test provided a concrete case for further prompt refinement and output validation. It did not establish that the complete AI workflow was finished.

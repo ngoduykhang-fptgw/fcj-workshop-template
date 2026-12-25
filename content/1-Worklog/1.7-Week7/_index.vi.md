@@ -1,57 +1,25 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
-weight: 1
+date: 2026-11-18
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
+## Trọng tâm trong tuần
+Phân tích kiến trúc ứng dụng AI và chuẩn bị bản nháp đầu tiên của hệ thống prompt.
 
+## Công việc thực hiện
+- Tiếp tục rà soát kiến trúc FabricAdvisor AI gồm Java 21, Spring Boot, SQLite và cơ chế chạy mô hình cục bộ thông qua llama.cpp.
+- Tìm hiểu vai trò được phân công cho mô hình Gemma 3 4B và bộ đánh giá Qwen 2.5 7B trong thiết kế dự án đã rà soát.
+- Nghiên cứu các yêu cầu người dùng và thuộc tính vải mà quy trình tư vấn cần nhận diện.
+- Xây dựng bản nháp đầu tiên của hệ thống prompt AI dựa trên quy trình tư vấn vải dự kiến của dự án.
+- Xem xét cách prompt cần giữ đúng ý định người dùng và cung cấp thông tin có thể biểu diễn bằng các trường dữ liệu đầu ra có cấu trúc.
 
-### Mục tiêu tuần 7:
+## Kiến thức và tiến độ
+- Hiểu rõ hơn mối liên hệ giữa kiến trúc ứng dụng, mô hình AI và quy trình xử lý yêu cầu người dùng.
+- Hình thành cấu trúc prompt ban đầu dựa trên yêu cầu chức năng của dự án.
+- Xác định các nội dung cần tiếp tục hoàn thiện và kiểm thử.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
-
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 7:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Tự đánh giá
+Hệ thống prompt vẫn ở giai đoạn bản nháp và nghiên cứu. Cần tiếp tục hoàn thiện và xác minh trước khi đánh giá mức độ đáp ứng.

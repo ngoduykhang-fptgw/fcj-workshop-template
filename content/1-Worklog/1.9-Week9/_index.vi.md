@@ -1,57 +1,25 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+date: 2026-12-04
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
+## Trọng tâm trong tuần
+Tiếp tục nghiên cứu hoạt động của prompt và rà soát các vấn đề được phát hiện trong quá trình nghiên cứu, kiểm tra trước đó.
 
+## Công việc thực hiện
+- Tiếp tục rà soát bản nháp prompt và yêu cầu đầu ra có cấu trúc của FabricAdvisor AI.
+- Xem xét lại các vấn đề trích xuất ý định được quan sát trong quá trình chạy thử cục bộ, đặc biệt là cách diễn giải điều kiện giá bằng số.
+- Rà soát khả năng biểu diễn nhất quán các yêu cầu về loại vải, chất liệu, mùa sử dụng, sở thích và ngân sách.
+- Xem xét bổ sung các ví dụ nhằm nhận diện cách diễn đạt tiếng Việt còn mơ hồ và cải thiện độ rõ ràng của chỉ dẫn prompt.
+- Ghi nhận kết quả nghiên cứu và những câu hỏi cần tiếp tục rà soát.
 
-### Mục tiêu tuần 9:
+## Kiến thức và tiến độ
+- Hiểu rõ hơn hành vi của prompt và các điểm có thể gây mơ hồ trong yêu cầu tiếng Việt.
+- Có cái nhìn rõ hơn về mối quan hệ giữa chỉ dẫn prompt và dữ liệu đầu ra có cấu trúc.
+- Hệ thống hóa các vấn đề còn tồn tại để tiếp tục nghiên cứu và rà soát dự án.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
-
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 9:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Tự đánh giá
+Tuần này tiếp nối công việc đã bắt đầu từ tháng trước. Trọng tâm là rà soát và nghiên cứu hướng cải thiện, không khẳng định mọi vấn đề của prompt đã được giải quyết.

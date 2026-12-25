@@ -1,57 +1,28 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+date: 2026-11-25
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
+## Trọng tâm trong tuần
+Nghiên cứu thành phần trích xuất ý định, hoàn thiện prompt và xem xét đầu ra có cấu trúc thông qua kiểm tra cục bộ.
 
+## Công việc thực hiện
+- Phân tích repository `fabric-intent-extractor` và cấu trúc dự án Java 21 / Maven.
+- Tìm hiểu quy trình chạy mô hình Llama 3.2 Instruct 3B Q4_K_M cục bộ và cơ chế giao tiếp với llama.cpp.
+- Nghiên cứu cách sử dụng Jackson và các khái niệm JSON Schema để xử lý, kiểm tra đầu ra có cấu trúc.
+- Hoàn thiện danh sách prompt và định nghĩa các trường dữ liệu đầu ra theo yêu cầu tư vấn vải của dự án.
+- Thực hiện quy trình biên dịch/chạy thử cục bộ và ghi nhận phản hồi HTTP 200 từ chat-completion endpoint.
+- Kiểm tra một yêu cầu tiếng Việt liên quan đến loại vải, mùa sử dụng, chất liệu và điều kiện giá.
+- Phát hiện lỗi diễn giải: cụm “trên 200000” được biểu diễn thành giá mục tiêu thay vì điều kiện giá tối thiểu.
 
-### Mục tiêu tuần 8:
+## Kiến thức và tiến độ
+- Có trải nghiệm thực tế với quy trình chạy Java/Maven và kiểm tra API cục bộ.
+- Cải thiện hiểu biết về hoàn thiện prompt và trích xuất ý định tiếng Việt.
+- Nhận thấy sự cần thiết phải đồng bộ chỉ dẫn prompt, trường dữ liệu JSON và điều kiện số học.
+- Hiểu rằng phản hồi HTTP thành công không đồng nghĩa với việc ý nghĩa được trích xuất chính xác.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
-
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
-
-### Kết quả đạt được tuần 8:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+## Tự đánh giá
+Kết quả chạy thử cục bộ cung cấp một trường hợp cụ thể để tiếp tục hoàn thiện prompt và xác thực đầu ra. Điều này chưa chứng minh toàn bộ quy trình AI đã hoàn thành.
