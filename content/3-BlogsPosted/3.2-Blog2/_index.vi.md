@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # AWS GROUND STATION: TỐI ƯU HÓA VIỆC THU NHẬN VÀ XỬ LÝ DỮ LIỆU VỆ TINH TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY
 
-![Blog 2](/images/Blog2.jpg)
+![Blog 2](/fcj-workshop-template/images/Blog2.jpg)
 
 **Ngày đăng:** 25/12/2026
 

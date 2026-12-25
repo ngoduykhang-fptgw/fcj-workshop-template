@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # AWS GROUND STATION: OPTIMIZING SATELLITE DATA ACQUISITION AND PROCESSING ON THE CLOUD
 
-![Blog 2](/images/Blog2.jpg)
+![Blog 2](/fcj-workshop-template/images/Blog2.jpg)
 
 **Publication date:** December 25, 2026
 

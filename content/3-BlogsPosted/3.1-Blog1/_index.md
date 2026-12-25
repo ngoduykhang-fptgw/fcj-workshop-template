@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # AWS FAULT INJECTION SERVICE: ENHANCING SYSTEM RESILIENCE THROUGH CONTROLLED CHAOS ENGINEERING
 
-![Blog 1](/images/Blog1.jpg)
+![Blog 1](/fcj-workshop-template/images/Blog1.jpg)
 
 **Publication date:** December 25, 2026
 
