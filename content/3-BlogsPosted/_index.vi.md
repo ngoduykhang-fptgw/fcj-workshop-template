@@ -1,20 +1,21 @@
 ---
 title: "Các bài blogs đã đăng"
-date: 2024-01-01
+date: 2026-12-25
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
+Phần này giới thiệu các bài viết kỹ thuật được đăng tải trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) trong quá trình thực tập. Các bài viết là kết quả của hoạt động nghiên cứu, trao đổi và phát triển nội dung mà tôi cùng các thành viên trong nhóm phối hợp thực hiện về AWS và những chủ đề công nghệ liên quan.
 
+### [Blog 1 - AWS FAULT INJECTION SERVICE: NÂNG CAO KHẢ NĂNG CHỊU LỖI THÔNG QUA CHAOS ENGINEERING CÓ KIỂM SOÁT](3.1-Blog1/)
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+Bài viết tìm hiểu AWS Fault Injection Service (AWS FIS), một dịch vụ được quản lý của AWS giúp kiểm tra khả năng chịu lỗi của ứng dụng thông qua các thử nghiệm mô phỏng sự cố có kiểm soát. Nội dung giới thiệu kiến trúc tổng thể, quy trình thực hiện thử nghiệm, cách lựa chọn môi trường, các ứng dụng thực tế và những lưu ý về an toàn khi triển khai Chaos Engineering.
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 2 - AWS GROUND STATION: TỐI ƯU HÓA VIỆC THU NHẬN VÀ XỬ LÝ DỮ LIỆU VỆ TINH TRÊN NỀN TẢNG ĐIỆN TOÁN ĐÁM MÂY](3.2-Blog2/)
 
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Bài viết giới thiệu AWS Ground Station, dịch vụ được quản lý cung cấp hạ tầng trạm mặt đất để giao tiếp với vệ tinh. Nội dung trình bày kiến trúc tổng thể, quy trình hoạt động, lựa chọn hạ tầng, ứng dụng thực tế và những lưu ý quan trọng khi thu nhận, xử lý dữ liệu vệ tinh trên AWS.
 
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 3 - ...](3.3-Blog3/)
+
+Nội dung đang được cập nhật.
